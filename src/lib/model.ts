@@ -11,7 +11,8 @@ export const MIN_PUNDITS = 1;
 export const MAX_PUNDITS = 4;
 /** Past races shown per horse (the three RECENT PERFORMANCES columns). */
 export const FORM_RACES = 3;
-export const GRADES = ["G1", "G2", "G3", "L"] as const;
+/** JRA grades, then the NAR / Japanese dirt grades (JpnI–III) and open class (OP). */
+export const GRADES = ["G1", "G2", "G3", "L", "Jpn1", "Jpn2", "Jpn3", "OP"] as const;
 export type Grade = (typeof GRADES)[number];
 export const SURFACES = ["Turf", "Dirt", "Jump"] as const;
 /** Newspaper marks: ◎ first choice, ○ second, ▲ third, △ place hopes, ☆ dark horse, × against. "" shows "--". */
