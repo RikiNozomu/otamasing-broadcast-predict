@@ -30,6 +30,11 @@ describe("board file", () => {
     expect(parseBoard(JSON.stringify({ ...base, runners: [{ number: 1 }, { number: 1 }] }))).toEqual({ ok: false, error: "runners: เบอร์ 1 ซ้ำ" });
     expect(parseBoard("{")).toEqual({ ok: false, error: "ไฟล์ไม่ใช่ JSON ที่ถูกต้อง" });
   });
+  it("takes Japanese dirt grades (JpnI–III) and OP for past races", () => {
+    const form = ["Jpn1", "Jpn2", "Jpn3"].map((grade) => ({ date: "2026-10-07", name: "Japan Dirt Classic", grade }));
+    const r = parseBoard(JSON.stringify({ race: { date: "2026-12-06", name: "Champions Cup", grade: "OP" }, runners: [{ number: 1, form }] }));
+    expect(r.ok && r.board.runners[0].form.map((f) => f.grade)).toEqual(["Jpn1", "Jpn2", "Jpn3"]);
+  });
   it("rejects a pick that is not one of the marks", () => {
     expect(parseBoard(JSON.stringify({ ...SAMPLE, pundits: [{ name: "a", picks: { "1": "X" } }] })).ok).toBe(false);
   });

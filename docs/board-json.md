@@ -9,7 +9,7 @@ whole board. Only `race.date`, `race.name` and the runners' `number` are require
   "race": {
     "date": "2026-11-29", "course": "Tokyo", "round": "12R", "postTime": "15:40", "timeZone": "JST",
     "name": "Japan Cup", "jpName": "第46回 ジャパンカップ",
-    "grade": "G1",            // G1 | G2 | G3 | L | null  (shown GI GII GIII LR)
+    "grade": "G1",            // G1 | G2 | G3 | L | Jpn1 | Jpn2 | Jpn3 | OP | null  (shown GI GII GIII LR JpnI JpnII JpnIII OP)
     "surface": "Turf",        // Turf | Dirt | Jump
     "distanceM": 2400
   },

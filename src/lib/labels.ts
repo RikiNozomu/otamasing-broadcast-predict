@@ -3,9 +3,10 @@ import type { Grade, PastRace, Race } from "./model";
 
 export const ordinal = (n: number) => n + (n % 100 >= 11 && n % 100 <= 13 ? "th" : ["th", "st", "nd", "rd"][n % 10] || "th");
 
-/** JRA grade pills: GI blue, GII red, GIII green, LR yellow. */
+/** Grade pills: GI / JpnI blue, GII / JpnII red, GIII / JpnIII green, LR yellow, OP grey. */
 export const GRADE_PILL: Record<Grade, { label: string; color: string }> = {
   G1: { label: "GI", color: "#0B1A78" }, G2: { label: "GII", color: "#E8231B" }, G3: { label: "GIII", color: "#2FA836" }, L: { label: "LR", color: "#F2B10F" },
+  Jpn1: { label: "JpnI", color: "#0B1A78" }, Jpn2: { label: "JpnII", color: "#E8231B" }, Jpn3: { label: "JpnIII", color: "#2FA836" }, OP: { label: "OP", color: "#8E8E8E" },
 };
 
 /** Rating box: 120+ gold, 110+ blue, 100+ bronze, lower grey. */
