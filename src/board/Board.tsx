@@ -19,8 +19,8 @@ export const TABLE_W = 1342;
 /** Top of the table header, its height, and each runner row's height. */
 export const HEAD_Y = 240;
 export const HEAD_H = 54;
-/** Figma's board font: Alumni Sans for Latin, Otamasing Display (Noto Sans Thai) for Thai. */
-export const BOARD_FONT = '"Alumni Sans Variable", var(--font-display)';
+/** Board font (was Alumni Sans in the Figma): Otamasing Display for Latin, Thai and Japanese. */
+export const BOARD_FONT = "var(--font-display)";
 export const ROW_H = 94;
 const BOTTOM = 38;
 export const boardHeight = (rows: number) => HEAD_Y + HEAD_H + rows * ROW_H + BOTTOM;
@@ -188,10 +188,10 @@ function Title({ b }: { b: BoardData }) {
       <div className="grid justify-items-end leading-none">
         <span className="flex items-center gap-2">
           {r.grade && <Pill color={GRADE_PILL[r.grade].color} className="h-[19px] px-3 text-[14px]">{GRADE_PILL[r.grade].label}</Pill>}
-          {r.jpName && <span data-testid="jp-name" className="text-[25px] text-black" style={{ fontFamily: '"Noto Serif JP Variable", serif' }}>{r.jpName}</span>}
+          {r.jpName && <span data-testid="jp-name" className="font-body text-[25px] text-black">{r.jpName}</span>}
         </span>
-        <span data-testid="race-name" className="mt-1 text-[95px] leading-[.95] font-bold text-black [text-shadow:0_4px_8px_rgb(0_0_0/.25)]">{r.name.toUpperCase()}</span>
-        <span className="mt-2 text-[28px] text-black">
+        <span data-testid="race-name" className="mt-1 text-[88px] leading-[1.02] tracking-[-0.01em] font-bold text-black [text-shadow:0_4px_8px_rgb(0_0_0/.25)]">{r.name.toUpperCase()}</span>
+        <span className="mt-2 text-[26px] text-black">
           {raceInfo(r)}{r.postTime && <> <b>POST TIME</b> {r.postTime} {r.timeZone}</>}
         </span>
       </div>

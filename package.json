@@ -13,9 +13,7 @@
     "test:e2e": "playwright test"
   },
   "dependencies": {
-    "@fontsource-variable/alumni-sans": "5.2.8",
-    "@fontsource-variable/noto-serif-jp": "5.2.9",
-    "@otamasing/broadcast-shared": "github:RikiNozomu/otamasing-broadcast-shared#8ac8dd13c537122825f4dd1bb079d3b950da21e6",
+    "@otamasing/broadcast-shared": "github:RikiNozomu/otamasing-broadcast-shared#73a1205829d4b81cde85ba3d351d936681876f4e",
     "flag-icons": "7.2.3",
     "html-to-image": "1.11.11",
     "jspdf": "2.5.2",
