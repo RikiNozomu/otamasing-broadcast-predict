@@ -94,7 +94,7 @@ function HorseCell({ h }: { h: Runner }) {
 
 function JockeyCell({ h }: { h: Runner }) {
   return (
-    <div className="grid min-w-0 content-center justify-items-center gap-[2px] px-1 leading-none" style={{ borderRight: `1px solid ${LINE}` }}>
+    <div className="grid min-w-0 grid-cols-[minmax(0,1fr)] content-center justify-items-center gap-[2px] px-3 leading-none" style={{ borderRight: `1px solid ${LINE}` }}>
       {h.silks ? <Silks name={h.silks} className="h-[40px] w-[48px]" /> : <span className="h-[40px]" />}
       <span className="flex w-full justify-center text-[16px] font-bold" style={{ color: INK }}><FitText grow={false}>{h.jockey.toUpperCase()}</FitText></span>
       <span className="flex items-center gap-1 text-[17px]" style={{ color: "#3A3A3A" }}>
