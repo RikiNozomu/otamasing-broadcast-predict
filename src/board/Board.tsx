@@ -81,7 +81,7 @@ function HorseCell({ h }: { h: Runner }) {
         <BoardFlag code={h.center} className="h-[16px] w-[24px]" />
         <FitText>{h.trainer.toUpperCase()}</FitText>
       </div>
-      <div className="text-[16px]" style={{ color: GREY }}>
+      <div className="flex text-[16px]" style={{ color: GREY }}>
         <FitText>{h.dam.toUpperCase()}{h.bms && <> <span className="lowercase">by</span> {h.bms.toUpperCase()}</>}</FitText>
       </div>
       <span className="absolute top-[24px] right-2 grid justify-items-center gap-1">
