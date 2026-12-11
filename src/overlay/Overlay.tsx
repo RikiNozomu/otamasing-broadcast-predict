@@ -77,7 +77,7 @@ export function Overlay() {
     // a transparent page for OBS; the app's dark colour-scheme would paint an opaque dark canvas behind it
     document.documentElement.style.colorScheme = "light";
     document.documentElement.style.background = document.body.style.background = "transparent";
-    document.title = "โอตะม้าซิ่ง Broadcast Predict · Overlay";
+    document.title = "สนทนาม้าซิ่ง Broadcast Predict · Overlay";
   }, []);
   return <div className="fixed inset-0"><ScrolledBoard /></div>;
 }

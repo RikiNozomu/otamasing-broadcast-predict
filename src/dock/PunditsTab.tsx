@@ -1,7 +1,7 @@
 /** ผู้ทายผล: 1–4 pundits (one column each on the board) and their mark for every horse. */
-import { Button } from "@otamasing/broadcast-shared/components/Button";
-import { Section, hintClass } from "@otamasing/broadcast-shared/components/Section";
-import { cx } from "@otamasing/broadcast-shared/lib/cx";
+import { Button } from "@talkmazing/broadcast-shared/components/Button";
+import { Section, hintClass } from "@talkmazing/broadcast-shared/components/Section";
+import { cx } from "@talkmazing/broadcast-shared/lib/cx";
 import { MARKS, MAX_PUNDITS, MIN_PUNDITS, type Pundit } from "../lib/model";
 import { update, useData } from "../lib/store";
 import { inputClass } from "./Field";

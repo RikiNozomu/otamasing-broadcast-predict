@@ -3,7 +3,7 @@
  * with their last three races, and 1–4 pundits with their picks. The dock keeps it in localStorage.
  */
 import { z } from "zod";
-import { SCHEMES, type Scheme } from "@otamasing/broadcast-shared/data";
+import { SCHEMES, type Scheme } from "@talkmazing/broadcast-shared/data";
 export { SCHEMES, type Scheme };
 
 export const MAX_RUNNERS = 30;

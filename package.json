@@ -1,9 +1,9 @@
 {
-  "name": "otamasing-broadcast-predict",
+  "name": "talkmazing-broadcast-predict",
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "OBS dock + long runner board with pundit predictions (shimbun style) for โอตะม้าซิ่ง, static site on GitHub Pages",
+  "description": "OBS dock + long runner board with pundit predictions (shimbun style) for สนทนาม้าซิ่ง, static site on GitHub Pages",
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
@@ -13,7 +13,7 @@
     "test:e2e": "playwright test"
   },
   "dependencies": {
-    "@otamasing/broadcast-shared": "github:RikiNozomu/otamasing-broadcast-shared#a8399bc118820f9580a7402934bfcba24f23e4f2",
+    "@talkmazing/broadcast-shared": "github:RikiNozomu/otamasing-broadcast-shared#a8399bc118820f9580a7402934bfcba24f23e4f2",
     "flag-icons": "7.2.3",
     "html-to-image": "1.11.11",
     "jspdf": "2.5.2",

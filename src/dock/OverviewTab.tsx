@@ -1,11 +1,11 @@
 /** ภาพรวม: scroll the overlay, import / export the board's JSON (one race per file), save it as JPG or PDF. */
 import { AnimatePresence } from "motion/react";
 import { useEffect, useRef, useState } from "react";
-import { Button, buttonClass } from "@otamasing/broadcast-shared/components/Button";
-import { Section, hintClass } from "@otamasing/broadcast-shared/components/Section";
-import { Switch } from "@otamasing/broadcast-shared/components/Switch";
-import { copyText, inObs, saveFile, saveJson } from "@otamasing/broadcast-shared/lib/download";
-import { cx } from "@otamasing/broadcast-shared/lib/cx";
+import { Button, buttonClass } from "@talkmazing/broadcast-shared/components/Button";
+import { Section, hintClass } from "@talkmazing/broadcast-shared/components/Section";
+import { Switch } from "@talkmazing/broadcast-shared/components/Switch";
+import { copyText, inObs, saveFile, saveJson } from "@talkmazing/broadcast-shared/lib/download";
+import { cx } from "@talkmazing/broadcast-shared/lib/cx";
 import { exportBoard, fileStem, parseBoard, type Board as BoardData } from "../lib/model";
 import { getData, setData, update, useData } from "../lib/store";
 import { boardJpeg, dataUrlBlob, jpegPdf } from "../lib/exportImage";

@@ -7,6 +7,7 @@ import { BoardSchema, type AppData } from "./model";
 import { sampleData } from "./sample";
 
 // own key: this site shares the rikinozomu.github.io origin (and its storage) with the other broadcast sites
+// legacy key, kept so saved data survives the talkmazing rebrand
 export const STORAGE_KEY = "otamasing-broadcast-predict/v1";
 const CHANNEL = "otamasing-broadcast-predict";
 

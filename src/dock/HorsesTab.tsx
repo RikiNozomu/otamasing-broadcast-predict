@@ -1,10 +1,10 @@
 /** ม้า: the runners, each with its horse, trainer, jockey, silks and up to three recent races. */
-import { Button } from "@otamasing/broadcast-shared/components/Button";
-import { Section, hintClass } from "@otamasing/broadcast-shared/components/Section";
-import { Switch } from "@otamasing/broadcast-shared/components/Switch";
-import { SilksPicker } from "@otamasing/broadcast-shared/components/SilksPicker";
+import { Button } from "@talkmazing/broadcast-shared/components/Button";
+import { Section, hintClass } from "@talkmazing/broadcast-shared/components/Section";
+import { Switch } from "@talkmazing/broadcast-shared/components/Switch";
+import { SilksPicker } from "@talkmazing/broadcast-shared/components/SilksPicker";
 import { useState } from "react";
-import { cx } from "@otamasing/broadcast-shared/lib/cx";
+import { cx } from "@talkmazing/broadcast-shared/lib/cx";
 import { FORM_RACES, GRADES, MAX_RUNNERS, RUN_STYLES, SURFACES, newPastRace, newRunner, type Grade, type PastRace, type Runner } from "../lib/model";
 import { GRADE_PILL } from "../lib/labels";
 import { update, useData } from "../lib/store";

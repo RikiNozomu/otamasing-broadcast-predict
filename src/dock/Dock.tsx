@@ -1,7 +1,7 @@
 /** The OBS Custom Browser Dock: ภาพรวม (scroll, files, JPG/PDF), การแข่งขัน, ผู้ทายผล, ม้า. */
 import { AnimatePresence, motion } from "motion/react";
 import { useCallback, useEffect, useRef, useState } from "react";
-import { cx } from "@otamasing/broadcast-shared/lib/cx";
+import { cx } from "@talkmazing/broadcast-shared/lib/cx";
 import { OverviewTab } from "./OverviewTab";
 import { RaceTab } from "./RaceTab";
 import { PunditsTab } from "./PunditsTab";
@@ -21,10 +21,10 @@ export function Dock() {
     window.clearTimeout(timer.current);
     timer.current = window.setTimeout(() => setToast(null), bad ? 6000 : 2500);
   }, []);
-  useEffect(() => { document.body.classList.add("bg-panel"); document.title = "โอตะม้าซิ่ง Broadcast Predict · Dock"; }, []);
+  useEffect(() => { document.body.classList.add("bg-panel"); document.title = "สนทนาม้าซิ่ง Broadcast Predict · Dock"; }, []);
   return (
     <div className="grid min-h-screen grid-rows-[auto_auto_1fr] bg-panel">
-      <div className="bg-navy px-3.5 py-2.5 font-display text-[15px] font-bold tracking-[.06em] uppercase">โอตะม้าซิ่ง Broadcast Predict</div>
+      <div className="bg-navy px-3.5 py-2.5 font-display text-[15px] font-bold tracking-[.06em] uppercase">สนทนาม้าซิ่ง Broadcast Predict</div>
       <div className="grid grid-cols-4 border-b border-line" role="tablist">
         {TABS.map(([k, label]) => (
           <button key={k} type="button" role="tab" aria-selected={tab === k} onClick={() => setTab(k)}

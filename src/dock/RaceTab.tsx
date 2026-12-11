@@ -1,7 +1,7 @@
 /** การแข่งขัน: race facts, the top-left picture, and the BK / PP box colours (like compact and intro). */
-import { Button, buttonClass } from "@otamasing/broadcast-shared/components/Button";
-import { Section, hintClass } from "@otamasing/broadcast-shared/components/Section";
-import { Switch } from "@otamasing/broadcast-shared/components/Switch";
+import { Button, buttonClass } from "@talkmazing/broadcast-shared/components/Button";
+import { Section, hintClass } from "@talkmazing/broadcast-shared/components/Section";
+import { Switch } from "@talkmazing/broadcast-shared/components/Switch";
 import { useEffect, useRef, useState } from "react";
 import { GRADES, PHOTO_H, PHOTO_W, photoTransform, PhotoPosSchema, SURFACES, type Grade, type PhotoPos, type Race, type Scheme, type Style } from "../lib/model";
 import { getData, setData, update, useData } from "../lib/store";
