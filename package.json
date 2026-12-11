@@ -13,7 +13,7 @@
     "test:e2e": "playwright test"
   },
   "dependencies": {
-    "@talkmazing/broadcast-shared": "github:RikiNozomu/otamasing-broadcast-shared#a8399bc118820f9580a7402934bfcba24f23e4f2",
+    "@talkmazing/broadcast-shared": "github:RikiNozomu/otamasing-broadcast-shared#ecd41bf9f094f0addbddc31f77570b340171e372",
     "flag-icons": "7.2.3",
     "html-to-image": "1.11.11",
     "jspdf": "2.5.2",
