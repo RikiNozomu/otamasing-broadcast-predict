@@ -1,7 +1,7 @@
-/* Tailwind with the โอตะม้าซิ่ง design-system tokens (from otamasing-broadcast-shared). */
+/* Tailwind with the สนทนาม้าซิ่ง design-system tokens (from otamasing-broadcast-shared). */
 @import "tailwindcss";
 
-@import "@otamasing/broadcast-shared/theme.css";
+@import "@talkmazing/broadcast-shared/theme.css";
 
 @layer base {
   :root { color-scheme: dark; }

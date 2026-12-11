@@ -1,6 +1,6 @@
-# otamasing-broadcast-predict
+# talkmazing-broadcast-predict (repo otamasing-broadcast-predict)
 
-OBS dock + Browser Source for โอตะม้าซิ่ง: a long runner board (BK, PP, horse, jockey with owner's silks, three recent
+OBS dock + Browser Source for สนทนาม้าซิ่ง: a long runner board (BK, PP, horse, jockey with owner's silks, three recent
 races) with prediction columns for 1–4 pundits, from the Figma frame "JRA20261129 TKY G1 Shimbun".
 
 - `#/dock` (OBS Custom Browser Dock): scroll the board row by row (the table header stays on top), edit the race, pundits

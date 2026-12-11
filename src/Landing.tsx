@@ -1,5 +1,5 @@
 /** Landing page (#/): what the two URLs are for, with a live preview. */
-import { Section, hintClass } from "@otamasing/broadcast-shared/components/Section";
+import { Section, hintClass } from "@talkmazing/broadcast-shared/components/Section";
 import { ScrolledBoard } from "./overlay/Overlay";
 
 export function Landing() {
@@ -11,7 +11,7 @@ export function Landing() {
   return (
     <main className="mx-auto grid max-w-[1100px] gap-5 px-4 pt-8 pb-14">
       <header>
-        <h1 className="m-0 mb-2 font-display text-[44px] leading-none font-extrabold uppercase">โอตะม้าซิ่ง Broadcast Predict</h1>
+        <h1 className="m-0 mb-2 font-display text-[44px] leading-none font-extrabold uppercase">สนทนาม้าซิ่ง Broadcast Predict</h1>
         <p className="m-0 max-w-[70ch] text-ink-muted">ตารางรายชื่อม้าแบบยาวพร้อมช่องทายผลของผู้ทัศนะ 1–4 คน เลื่อนขึ้นลงจาก dock ได้ (หัวตารางค้างไว้ด้านบน) ส่งออกเป็น JPG / PDF ได้ ข้อมูลเก็บในเบราว์เซอร์ของเครื่องนี้เท่านั้น ไฟล์ JSON หนึ่งไฟล์ = หนึ่งรายการ</p>
       </header>
       <div className="grid grid-cols-[repeat(auto-fit,minmax(280px,1fr))] gap-3">

@@ -4,12 +4,12 @@
  * The JPG / PDF export draws the same board at full height.
  */
 import type { CSSProperties, ReactNode } from "react";
-import { boxColors, drawOf, numberFont, type Pair } from "@otamasing/broadcast-shared/lib/colors";
-import { Flag } from "@otamasing/broadcast-shared/components/Flag";
-import { FitText } from "@otamasing/broadcast-shared/components/FitText";
-import { Logo } from "@otamasing/broadcast-shared/components/Logo";
-import { Silks } from "@otamasing/broadcast-shared/components/Silks";
-import { cx } from "@otamasing/broadcast-shared/lib/cx";
+import { boxColors, drawOf, numberFont, type Pair } from "@talkmazing/broadcast-shared/lib/colors";
+import { Flag } from "@talkmazing/broadcast-shared/components/Flag";
+import { FitText } from "@talkmazing/broadcast-shared/components/FitText";
+import { Logo } from "@talkmazing/broadcast-shared/components/Logo";
+import { Silks } from "@talkmazing/broadcast-shared/components/Silks";
+import { cx } from "@talkmazing/broadcast-shared/lib/cx";
 import { FORM_RACES, photoTransform, type Board as BoardData, type PastRace, type Runner } from "../lib/model";
 import { courseLine, dotDate, finishBg, GRADE_PILL, ordinal, raceInfo, ratingColor, ratingValue, RUN_STYLE_COLOR } from "../lib/labels";
 
@@ -19,7 +19,7 @@ export const TABLE_W = 1342;
 /** Top of the table header, its height, and each runner row's height. */
 export const HEAD_Y = 240;
 export const HEAD_H = 54;
-/** Board font (was Alumni Sans in the Figma): Otamasing Display for Latin, Thai and Japanese. */
+/** Board font (was Alumni Sans in the Figma): Talkmazing Display for Latin, Thai and Japanese. */
 export const BOARD_FONT = "var(--font-display)";
 export const ROW_H = 94;
 const BOTTOM = 38;
